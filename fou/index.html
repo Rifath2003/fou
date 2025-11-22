@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IIUC Lost & Found</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind PRECOMPILED CSS (no script needed) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="bg-white font-inter" style="font-family: 'Inter', sans-serif;">
+
+<div class="w-full mx-auto">
+
+  <!-- NAV -->
+  <nav class="w-full flex items-center justify-between py-4 px-4 md:px-6 bg-white shadow">
+    <div class="flex items-center space-x-2">
+      <div class="w-8 h-8 bg-blue-600 text-white rounded-lg flex items-center justify-center">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </div>
+      <span class="text-base md:text-lg font-semibold text-gray-800">IIUC Lost & Found</span>
+    </div>
+
+    <div class="hidden md:flex items-center space-x-8 text-sm text-gray-700">
+      <a href="#" class="hover:text-blue-600">Find Items</a>
+      <a href="#" class="hover:text-blue-600">Report Found</a>
+      <a href="#" class="hover:text-blue-600">About Us</a>
+    </div>
+
+    <div>
+      <a class="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm flex items-center space-x-2" href="#">
+        <i class="fa-solid fa-arrow-right-to-bracket"></i>
+        <span>Sign In</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="w-full text-center px-4 py-16 md:py-20 bg-gradient-to-b from-blue-50 to-gray-50">
+    <h1 class="text-3xl md:text-5xl font-bold text-gray-900 leading-snug md:leading-tight">
+      Find What's Lost,<br>Return What's Found
+    </h1>
+
+    <p class="text-gray-600 mt-4 max-w-xl mx-auto text-sm md:text-base">
+      A community-driven platform for IIUC students to report found items and search for lost belongings.
+    </p>
+
+    <div class="flex flex-col md:flex-row items-center justify-center mt-8 space-y-3 md:space-y-0 md:space-x-4">
+      <a class="bg-blue-600 w-full md:w-auto text-white px-6 py-3 rounded-lg text-sm flex items-center justify-center space-x-2" href="#">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <span>Find Lost Items</span>
+      </a>
+
+      <a class="border border-gray-300 w-full md:w-auto text-gray-700 px-6 py-3 rounded-lg text-sm flex items-center justify-center space-x-2" href="#">
+        <i class="fa-solid fa-upload"></i>
+        <span>Report Found Item</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="w-full py-14 px-4">
+    <h2 class="text-2xl md:text-3xl font-bold text-center text-gray-900">How It Works</h2>
+    <p class="text-center text-gray-600 text-sm md:text-base mt-2">
+      Simple steps to reunite with your belongings
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto mt-10">
+
+      <div class="border border-gray-200 rounded-xl p-6 bg-white">
+        <div class="w-10 h-10 bg-blue-600 text-white rounded-lg flex items-center justify-center">
+          <i class="fa-solid fa-sign-in-alt"></i>
+        </div>
+        <h3 class="mt-4 font-semibold text-gray-900 text-lg">1. Sign In</h3>
+        <p class="text-gray-600 text-sm mt-1">Log in with your IIUC Google account to access the platform</p>
+      </div>
+
+      <div class="border border-gray-200 rounded-xl p-6 bg-white">
+        <div class="w-10 h-10 bg-blue-600 text-white rounded-lg flex items-center justify-center">
+          <i class="fa-solid fa-upload"></i>
+        </div>
+        <h3 class="mt-4 font-semibold text-gray-900 text-lg">2. Report or Search</h3>
+        <p class="text-gray-600 text-sm mt-1">Post found items with details or browse listings for your lost belongings</p>
+      </div>
+
+      <div class="border border-gray-200 rounded-xl p-6 bg-white">
+        <div class="w-10 h-10 bg-blue-600 text-white rounded-lg flex items-center justify-center">
+          <i class="fa-solid fa-comment"></i>
+        </div>
+        <h3 class="mt-4 font-semibold text-gray-900 text-lg">3. Connect</h3>
+        <p class="text-gray-600 text-sm mt-1">Contact the finder or owner through provided contact information</p>
+      </div>
+
+      <div class="border border-gray-200 rounded-xl p-6 bg-white">
+        <div class="w-10 h-10 bg-green-500 text-white rounded-lg flex items-center justify-center">
+          <i class="fa-solid fa-check"></i>
+        </div>
+        <h3 class="mt-4 font-semibold text-gray-900 text-lg">4. Solve</h3>
+        <p class="text-gray-600 text-sm mt-1">Mark items as returned when successfully reunited with their owner</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="w-full bg-blue-600 text-center text-white py-16 px-4">
+    <h2 class="text-2xl md:text-3xl font-bold">Ready to Get Started?</h2>
+    <p class="mt-2 text-sm md:text-base">Join the IIUC community in helping each other find lost items</p>
+
+    <a class="mt-8 inline-block bg-white text-blue-600 px-6 py-3 rounded-lg font-medium text-sm md:text-base" href="#">
+      Sign In Now
+    </a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="w-full bg-gray-50 py-12 px-6">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 max-w-6xl mx-auto">
+
+      <div>
+        <div class="flex items-center space-x-2">
+          <div class="w-8 h-8 bg-blue-600 text-white rounded-lg flex items-center justify-center">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+          <span class="font-semibold text-gray-800">IIUC Lost & Found</span>
+        </div>
+        <p class="text-gray-600 text-sm mt-3">
+          Helping IIUC students reconnect with their lost belongings.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="font-semibold text-gray-800">Quick Links</h4>
+        <ul class="mt-3 text-gray-600 text-sm space-y-2">
+          <li><a href="#" class="hover:text-blue-600">Find Lost Items</a></li>
+          <li><a href="#" class="hover:text-blue-600">Report Found Item</a></li>
+          <li><a href="#" class="hover:text-blue-600">About Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-semibold text-gray-800">Contact</h4>
+        <p class="text-gray-600 text-sm mt-3">
+          IIUC Campus<br>
+          Chittagong, Bangladesh<br>
+          Email: lostandfound@iiuc.ac.bd
+        </p>
+      </div>
+
+    </div>
+
+    <p class="text-center text-gray-500 text-xs mt-10">
+      © 2025 IIUC Lost & Found. All rights reserved.
+    </p>
+  </footer>
+
+</div>
+
+</body>
+</html>
